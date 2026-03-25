@@ -1,0 +1,13 @@
+{
+  "name": "@kilocode/worktrunk-plugin",
+  "version": "1.0.0",
+  "description": "Worktrunk integration for OpenCode and Kilo Code",
+  "main": "plugin.ts",
+  "type": "module",
+  "dependencies": {
+    "@kilocode/sdk": "latest"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
